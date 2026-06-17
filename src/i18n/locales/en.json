@@ -1,0 +1,70 @@
+{
+  "app_name": "NumeraVeda",
+  "tagline": "Ancient Wisdom. Universal Numbers.",
+  "disclaimer": "For entertainment purposes only. Results are not guaranteed.",
+  "home": {
+    "title": "What do you want to explore?",
+    "choose_entity": "Choose an entity type",
+    "person": "Individual Person",
+    "nation": "Nation / Country",
+    "organisation": "Organisation",
+    "company": "Company / Business",
+    "market": "Market / Index"
+  },
+  "input": {
+    "full_name": "Full Name",
+    "birth_date": "Date of Birth",
+    "founding_date": "Founding / Established Date",
+    "entity_name": "Name of Entity",
+    "placeholder_name": "Enter full name as used officially",
+    "analyse": "Reveal Analysis",
+    "tradition": "Select Tradition",
+    "all_traditions": "All Traditions (Comprehensive)"
+  },
+  "results": {
+    "core_number": "Core Number",
+    "life_path": "Life Path",
+    "destiny": "Destiny Number",
+    "soul_urge": "Soul Urge",
+    "personality": "Personality",
+    "personal_year": "Personal Year {{year}}",
+    "personal_month": "Personal Month",
+    "personal_day": "Personal Day",
+    "moolank": "Moolank (Birth Number)",
+    "bhagyank": "Bhagyank (Fate Number)",
+    "namank": "Namank (Name Number)",
+    "pinnacles": "Life Pinnacles",
+    "challenges": "Challenges",
+    "lo_shu": "Lo Shu Grid",
+    "missing": "Missing Numbers",
+    "dominant": "Dominant Numbers",
+    "synthesis": "Synthesis",
+    "current_cycle": "Current Cycle",
+    "share": "Share Report",
+    "save": "Save to History"
+  },
+  "traditions": {
+    "ankshastra": "Ankshastra (Vedic)",
+    "pythagorean": "Pythagorean",
+    "chaldean": "Chaldean",
+    "kabbalah": "Kabbalah",
+    "ethiopian": "Ethiopian (Ge'ez)",
+    "lo_shu": "Lo Shu (Chinese)",
+    "tamil": "Tamil"
+  },
+  "nav": {
+    "home": "Explore",
+    "history": "History",
+    "learn": "Learn",
+    "settings": "Settings"
+  },
+  "settings": {
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light",
+    "about": "About NumeraVeda",
+    "about_text": "NumeraVeda synthesises seven traditions of numerology — Ankshastra, Pythagorean, Chaldean, Kabbalah, Ethiopian, Lo Shu, and Tamil — to provide a multidimensional view of numeric energies. This app is offered freely to all people of the world, without advertisements, without charges.",
+    "disclaimer_full": "Numerology is an ancient interpretive art. The results of this app are for entertainment, reflection, and self-exploration only. They do not constitute predictions, guarantees, or professional advice of any kind."
+  }
+}

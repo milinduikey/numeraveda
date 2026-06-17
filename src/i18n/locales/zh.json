@@ -1,0 +1,1 @@
+{ "app_name": "NumeraVeda", "tagline": "Ancient Wisdom. Universal Numbers.", "disclaimer": "For entertainment purposes only.", "nav": { "home": "Explore", "history": "History", "learn": "Learn", "settings": "Settings" }, "input": { "full_name": "Full Name", "birth_date": "Date of Birth", "analyse": "Reveal Analysis" } }
