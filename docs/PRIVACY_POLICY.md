@@ -1,6 +1,6 @@
 # Privacy Policy — NumeraVeda
 
-**Last updated: [DATE]**
+**Last updated: 21 June 2026**
 
 ## Our Commitment
 
@@ -11,8 +11,10 @@ NumeraVeda is offered freely to all people of the world. We do not display adver
 When you use NumeraVeda, you may enter:
 - A name (your own, or the name of a nation, organisation, company, or market you're curious about)
 - A date (birth date or founding date)
+- Optionally, a birth time and birth place (city, or latitude/longitude and time-zone offset) — used only to calculate a Vedic astrology chart
+- Optionally, life-event dates and numbers (such as a marriage date, a house number, or a vehicle number) and the birth dates of family members or associates — used only to calculate the optional "Life Events" analysis
 
-**This information is processed entirely on your device.** It is never transmitted to NumeraVeda's developer, to Anthropic, to Google, or to any third party. There are no servers involved in calculating your results — every number is computed locally using on-device logic.
+**All of this information is processed entirely on your device.** It is never transmitted to NumeraVeda's developer, to Anthropic, to Google, or to any third party. There are no servers involved in calculating your results — every number and every astrological position is computed locally using on-device logic. The app makes no network connections to perform its calculations.
 
 ## Local Storage
 
@@ -47,7 +49,7 @@ If this policy changes, the updated version will be published within the app and
 
 ## Contact
 
-For questions about this privacy policy, contact: [YOUR EMAIL ADDRESS]
+For questions about this privacy policy, contact: numeraveda@gmail.com
 
 ---
 
